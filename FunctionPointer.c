@@ -24,9 +24,9 @@ int main()
     r = Sum(20,20);
     printf("r= %d\n", r);
 
-    int (*p)(int, int);     //Function Pointer
-    p = Sub;                // We are ADEED Sum function Address in the P pointer
-    r = (* p)(10,20);       // We are calling the function Indirectly 
+    int (*p)(int, int);     //  Function Pointer
+    p = Sub;                //  We are ADEED Sum function Address in the P pointer
+    r = (* p)(10,20);       //  We are calling the function Indirectly 
     printf("r= %d\n", r);
 
     p = Sum;
